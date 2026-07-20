@@ -63,8 +63,3 @@ flutter:
     - family: Montserrat
       fonts:
         - asset: assets/fonts/Montserrat-VariableFont_wght.ttf
-    - family: UbuntuMono
-      fonts:
-        - asset: assets/fonts/UbuntuMono-Regular.ttf
-        - asset: assets/fonts/UbuntuMono-Bold.ttf
-          weight: 700
