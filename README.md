@@ -17,11 +17,11 @@ The UI uses a dark theme with orange accents and cream-colored text, consistent 
 1. Ensure you have [Flutter](https://docs.flutter.dev/get-started/install) installed on your machine.
 2. Clone the repository:
    ```
-   git clone https://github.com/<your-username>/Sanol_SherwinSid_Lab2.git
+   git clone https://github.com/<your-username>/Sanol_SherwinSid_Lab3.git
    ```
 3. Navigate to the project directory:
    ```
-   cd Sanol_SherwinSid_Lab2
+   cd Sanol_SherwinSid_Lab3
    ```
 4. Install dependencies:
    ```
